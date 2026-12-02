@@ -1,3 +1,6 @@
-AI was used in generating some plotting and model code, however was checked and rewritten in order to function properly. 
-AI was used in developing the R script to parse the data. 
-AI helped to find the information for some references (which were double checked)
+The code in R to parse through the data was developed using ChatGPT. 
+After the data was parsed I double checked different rows to ensure the data was parsed correctly. 
+
+Some of the code for analysis, primarily plotting was written by AI. 
+Any code written by AI was double checked and editted to fit exactly what I intended. 
+
